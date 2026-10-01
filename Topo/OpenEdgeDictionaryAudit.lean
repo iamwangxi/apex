@@ -1,0 +1,87 @@
+import Topo.OpenEdgeLocalFlatness
+import Topo.OpenEdgeChart
+import Topo.RibbonDiskEdgeIncidence
+import Topo.RibbonDiskDictionary
+
+/-! Exhaustive audit of all declarations in the four OpenEdgeDictionary proof modules. -/
+
+#print axioms Topo.ClassicalInputs.ArcSystem.OpenEdgeLocalFlatness
+#print axioms Topo.ClassicalInputs.OpenEdgeChart
+#print axioms Topo.ClassicalInputs.OpenEdgeChart._sizeOf_1
+#print axioms Topo.ClassicalInputs.OpenEdgeChart._sizeOf_inst
+#print axioms Topo.ClassicalInputs.OpenEdgeChart.axis_closure
+#print axioms Topo.ClassicalInputs.OpenEdgeChart.casesOn
+#print axioms Topo.ClassicalInputs.OpenEdgeChart.chart
+#print axioms Topo.ClassicalInputs.OpenEdgeChart.continuous_toSphere
+#print axioms Topo.ClassicalInputs.OpenEdgeChart.cover
+#print axioms Topo.ClassicalInputs.OpenEdgeChart.ctorIdx
+#print axioms Topo.ClassicalInputs.OpenEdgeChart.flank
+#print axioms Topo.ClassicalInputs.OpenEdgeChart.flank_preconnected
+#print axioms Topo.ClassicalInputs.OpenEdgeChart.flank_subset
+#print axioms Topo.ClassicalInputs.OpenEdgeChart.graph_axis
+#print axioms Topo.ClassicalInputs.OpenEdgeChart.halfSquare
+#print axioms Topo.ClassicalInputs.OpenEdgeChart.halfSquare.eq_1
+#print axioms Topo.ClassicalInputs.OpenEdgeChart.localSides
+#print axioms Topo.ClassicalInputs.OpenEdgeChart.localSides._proof_1
+#print axioms Topo.ClassicalInputs.OpenEdgeChart.lower_interval_preconnected
+#print axioms Topo.ClassicalInputs.OpenEdgeChart.mem_neighborhood
+#print axioms Topo.ClassicalInputs.OpenEdgeChart.mk
+#print axioms Topo.ClassicalInputs.OpenEdgeChart.mk._flat_ctor
+#print axioms Topo.ClassicalInputs.OpenEdgeChart.mk.inj
+#print axioms Topo.ClassicalInputs.OpenEdgeChart.mk.injEq
+#print axioms Topo.ClassicalInputs.OpenEdgeChart.mk.noConfusion
+#print axioms Topo.ClassicalInputs.OpenEdgeChart.mk.sizeOf_spec
+#print axioms Topo.ClassicalInputs.OpenEdgeChart.neighborhood
+#print axioms Topo.ClassicalInputs.OpenEdgeChart.noConfusion
+#print axioms Topo.ClassicalInputs.OpenEdgeChart.noConfusionType
+#print axioms Topo.ClassicalInputs.OpenEdgeChart.open_neighborhood
+#print axioms Topo.ClassicalInputs.OpenEdgeChart.rec
+#print axioms Topo.ClassicalInputs.OpenEdgeChart.recOn
+#print axioms Topo.ClassicalInputs.OpenEdgeChart.toSphere
+#print axioms Topo.ClassicalInputs.OpenEdgeChart.upper_interval_preconnected
+#print axioms Topo.ClassicalInputs.OpenEdgeInterval
+#print axioms Topo.ClassicalInputs.OpenEdgeLocalFlatnessTheorem
+#print axioms Topo.ClassicalInputs.OpenEdgeLocalSides
+#print axioms Topo.ClassicalInputs.OpenEdgeLocalSides._sizeOf_1
+#print axioms Topo.ClassicalInputs.OpenEdgeLocalSides._sizeOf_inst
+#print axioms Topo.ClassicalInputs.OpenEdgeLocalSides.axis_closure
+#print axioms Topo.ClassicalInputs.OpenEdgeLocalSides.casesOn
+#print axioms Topo.ClassicalInputs.OpenEdgeLocalSides.cover
+#print axioms Topo.ClassicalInputs.OpenEdgeLocalSides.ctorIdx
+#print axioms Topo.ClassicalInputs.OpenEdgeLocalSides.flank
+#print axioms Topo.ClassicalInputs.OpenEdgeLocalSides.flank_preconnected
+#print axioms Topo.ClassicalInputs.OpenEdgeLocalSides.flank_subset
+#print axioms Topo.ClassicalInputs.OpenEdgeLocalSides.mem_neighborhood
+#print axioms Topo.ClassicalInputs.OpenEdgeLocalSides.mk
+#print axioms Topo.ClassicalInputs.OpenEdgeLocalSides.mk._flat_ctor
+#print axioms Topo.ClassicalInputs.OpenEdgeLocalSides.mk.inj
+#print axioms Topo.ClassicalInputs.OpenEdgeLocalSides.mk.injEq
+#print axioms Topo.ClassicalInputs.OpenEdgeLocalSides.mk.noConfusion
+#print axioms Topo.ClassicalInputs.OpenEdgeLocalSides.mk.sizeOf_spec
+#print axioms Topo.ClassicalInputs.OpenEdgeLocalSides.neighborhood
+#print axioms Topo.ClassicalInputs.OpenEdgeLocalSides.noConfusion
+#print axioms Topo.ClassicalInputs.OpenEdgeLocalSides.noConfusionType
+#print axioms Topo.ClassicalInputs.OpenEdgeLocalSides.open_neighborhood
+#print axioms Topo.ClassicalInputs.OpenEdgeLocalSides.rec
+#print axioms Topo.ClassicalInputs.OpenEdgeLocalSides.recOn
+#print axioms Topo.ClassicalInputs.OpenEdgeLocalSides.swap
+#print axioms Topo.ClassicalInputs.OpenEdgeLocalSides.swap._proof_1
+#print axioms Topo.ClassicalInputs.OpenEdgeLocalSides.swap._proof_2
+#print axioms Topo.ClassicalInputs.OpenEdgeLocalSides.swap._proof_3
+#print axioms Topo.ClassicalInputs.OpenEdgeLocalSides.swap._proof_4
+#print axioms Topo.ClassicalInputs.OpenEdgeSquare
+#print axioms Topo.ClassicalInputs.PlanarComplement.edgeFaceIncidence_of_local_flatness
+#print axioms Topo.ClassicalInputs.PlanarComplement.edge_subset_face_closure_of_local_flatness
+#print axioms Topo.ClassicalInputs.PlanarComplement.face_closure_in_local_sides
+#print axioms Topo.ClassicalInputs.PlanarComplement.retainedDiskEdgeFaceIncidence_of_local_flatness
+#print axioms Topo.ClassicalInputs.edgeChartZero
+#print axioms Topo.ClassicalInputs.edgeChartZero._proof_1
+#print axioms Topo.ClassicalInputs.local_flatness_of_charts
+#print axioms Topo.ClassicalInputs.local_flatness_theorem_of_PL_charts
+#print axioms Topo.RealRibbon.Certificate.component_eq_realize_of_local_flatness
+#print axioms Topo.RealRibbon.Certificate.dictionaryOfLocalFlatness
+#print axioms Topo.RealRibbon.Certificate.dictionaryOfLocalFlatness._proof_1
+#print axioms Topo.RealRibbon.Certificate.dictionaryOfLocalFlatness_realize
+#print axioms Topo.RealRibbon.Certificate.dictionary_all_of_local_flatness
+#print axioms Topo.RealRibbon.certificate_with_PL_exists
+#print axioms Topo.RealRibbon.fixed_model_dictionary_exists

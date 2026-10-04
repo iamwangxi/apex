@@ -1,0 +1,407 @@
+{
+  "module": "Topo.CurveComplexMain",
+  "name": "Topo.CurveComplexMain.genus_two_contractible",
+  "chain": "Topo.CurveComplexContractibility.conditional_contractibility_chain_direct",
+  "chain_role": "retained 34-input direct transfer chain; explicitly receives C1e, C4d, HR, L and N",
+  "binders": [
+    "c1",
+    "c1r",
+    "c3",
+    "c2a",
+    "c2b",
+    "c4i",
+    "c4ls",
+    "c4m",
+    "hS",
+    "hB",
+    "c5e",
+    "c5g",
+    "c5c",
+    "properArc",
+    "hm",
+    "hHcone",
+    "hMC",
+    "hCC",
+    "hBH",
+    "hDCC",
+    "hOCC",
+    "hE",
+    "hTC",
+    "hSquare",
+    "hPower",
+    "curveG",
+    "curveP",
+    "curveC",
+    "curveT",
+    "curveI",
+    "curveB",
+    "curveE",
+    "interiorG",
+    "interiorB",
+    "annulusC",
+    "disjointA",
+    "interiorE",
+    "parallel",
+    "closedBaer",
+    "closedSlopes"
+  ],
+  "parameter_declarations": [
+    "Topo.ClassicalInputs.RelativeTameness",
+    "Topo.ClassicalInputs.PLRegularNeighborhood",
+    "Topo.ClassicalInputs.PlanarComplementTheorem",
+    "Topo.ClassicalInputs.JordanSchoenflies",
+    "Topo.ClassicalInputs.ArcNonseparation",
+    "Topo.ClassicalInputs.InteriorEndpointIsotopy",
+    "Topo.ClassicalInputs.BasedLoopIsotopySplit",
+    "Topo.ClassicalInputs.MixedEndpointIsotopy",
+    "Topo.TwoPointDiskTwist.DiskArcStraightening",
+    "Topo.TwoPointDiskTwist.TwoStrandBraidGeneration",
+    "Topo.ClassicalInputs.DiskPointTransport",
+    "Topo.ClassicalInputs.GraphGeneralPosition",
+    "Topo.ClassicalInputs.BigonCriterion",
+    "Topo.ClassicalInputs.BigonSurgeryWithSpectators",
+    "Topo.GenusTwoCoverInputs.ConeCompatibleCoverExists",
+    "Topo.GenusTwoCoverInputs.UnbranchedHomotopyLifting",
+    "Topo.GenusTwoCoverInputs.SymmetricMappingClasses",
+    "Topo.GenusTwoCoverInputs.ChangeCoordinates",
+    "Topo.GenusTwoCoverInputs.BirmanHilden",
+    "Topo.LiftReverseAdjacency.DisjointPairCoordinates",
+    "Topo.LiftReverseAdjacency.CrossingPairCoordinates",
+    "Topo.TwistClassical.EquivariantCollar",
+    "Topo.TwistClassical.TwistComparison",
+    "Topo.TwoPointDiskTwist.HalfTwistSquareNormalForm",
+    "Topo.TwoPointDiskTwist.NonzeroDehnTwistPowerRigidity",
+    "Topo.GenusTwoInputs.GeneralPosition",
+    "Topo.GenusTwoInputs.SeparatingParity",
+    "Topo.GenusTwoInputs.SeparatingCut",
+    "Topo.GenusTwoInputs.AnnulusIsotopy",
+    "Topo.GenusTwoInputs.TorusDichotomy",
+    "Topo.GenusTwoInputs.IncompressibleEssential",
+    "Topo.GenusTwoInputs.BigonCriterion",
+    "Topo.GenusTwoInputs.ClosedCurveBaer",
+    "Topo.StandardSubsurfaceCurves.DiskSchoenflies",
+    "Topo.StandardSubsurfaceCurves.BoundaryPreservation",
+    "Topo.StandardSubsurfaceCurves.InteriorGeneralPosition",
+    "Topo.StandardSubsurfaceCurves.InteriorBigonCriterion",
+    "Topo.StandardSubsurfaceCurves.AnnulusCircleClassification",
+    "Topo.StandardSubsurfaceCurves.DisjointIsotopicAnnulus",
+    "Topo.StandardSubsurfaceCurves.InteriorCurveBaer",
+    "Topo.StandardSubsurfaceCurves.ParallelCopy",
+    "Topo.CappedTorusBridge.ClosedTorusCurveBaer",
+    "Topo.CappedTorusBridge.ClosedTorusClassification",
+    "Topo.CappedTorusBridge.ClosedTorusSlopes",
+    "Topo.CappedTorusBridge.ClosedTorusClassificationH",
+    "Topo.CappedTorusBridge.ClosedTorusSlopesH",
+    "Topo.GenusTwoInputs.TorusSlopes",
+    "Topo.PLBigonSurgery.ProperDiskArcSchoenflies",
+    "Topo.PLBigonSurgery.DiskAlexander",
+    "Topo.MarkedSphere.JointMinimalPosition.FiniteSimultaneousMinimalPosition"
+  ],
+  "sphere_module": "Topo.CurveComplexMain",
+  "sphere_name": "Topo.CurveComplexMain.strongDeformationRetraction_X",
+  "sphere_binders": [
+    "c1",
+    "c1r",
+    "c3",
+    "c2a",
+    "c2b",
+    "c4i",
+    "c4ls",
+    "c4m",
+    "hS",
+    "hB",
+    "c5e",
+    "c5g",
+    "c5c",
+    "properArc"
+  ],
+  "alternatives": [
+    {
+      "name": "Topo.CappedTorusBridge.genus_two_contractible_of_closed_torus_single",
+      "binders": [
+        "c1",
+        "c1r",
+        "c3",
+        "c2a",
+        "c2b",
+        "c4i",
+        "c4ls",
+        "c4m",
+        "hS",
+        "hB",
+        "c5e",
+        "c5g",
+        "c5c",
+        "c5s",
+        "hHcone",
+        "hHL",
+        "hMC",
+        "hCC",
+        "hBH",
+        "hDCC",
+        "hOCC",
+        "hE",
+        "hTC",
+        "hSquare",
+        "hPower",
+        "hHatcher",
+        "curveG",
+        "curveP",
+        "curveC",
+        "curveA",
+        "curveT",
+        "curveI",
+        "curveB",
+        "curveE",
+        "diskJ",
+        "boundary",
+        "interiorG",
+        "interiorB",
+        "annulusC",
+        "disjointA",
+        "interiorE",
+        "parallel",
+        "closedSlopesH"
+      ]
+    },
+    {
+      "name": "Topo.CurveComplexContractibility.genus_two_contractible",
+      "binders": [
+        "c1",
+        "c1r",
+        "c3",
+        "c2a",
+        "c2b",
+        "c4i",
+        "c4ls",
+        "c4m",
+        "hS",
+        "hB",
+        "c5e",
+        "c5g",
+        "c5c",
+        "c5s",
+        "hHcone",
+        "hHL",
+        "hMC",
+        "hCC",
+        "hBH",
+        "hDCC",
+        "hOCC",
+        "hE",
+        "hTC",
+        "hSquare",
+        "hPower",
+        "hHatcher",
+        "curveG",
+        "curveP",
+        "curveC",
+        "curveA",
+        "curveT",
+        "curveI",
+        "curveB",
+        "curveE",
+        "diskJ",
+        "boundary",
+        "interiorG",
+        "interiorB",
+        "annulusC",
+        "disjointA",
+        "interiorE",
+        "parallel",
+        "curveS"
+      ]
+    }
+  ],
+  "retained_closed_torus_name": "Topo.CappedTorusBridge.genus_two_contractible_of_closed_torus",
+  "hatcher_derivation_name": "Topo.CurveComplexMain.hatcher_contractible",
+  "nonloop_disk_side_name": "Topo.MarkedSphere.SurgerySpecifications.nonloopdiskside_proved",
+  "hatcher_derivation_premises": "`c1 : RelativeTameness`, `c2a : JordanSchoenflies`, `c2b : ArcNonseparation`, `c4i : InteriorEndpointIsotopy`, `c4ls : BasedLoopIsotopySplit`, `c5g : GraphGeneralPosition`, `c5c : ClassicalInputs.BigonCriterion`, `properArc : PLBigonSurgery.ProperDiskArcSchoenflies`, `hm : MarkedSphere.JointMinimalPosition.FiniteSimultaneousMinimalPosition`.",
+  "hatcher_binders": [
+    "c1",
+    "c2a",
+    "c2b",
+    "c4i",
+    "c4ls",
+    "c5g",
+    "c5c",
+    "properArc",
+    "hm"
+  ],
+  "nonloop_disk_side_binders": [
+    "hT",
+    "hJ",
+    "hN",
+    "hPS",
+    "hA"
+  ],
+  "release_stage": "final",
+  "work_spec_derivations": [
+    {
+      "spec": "A: NonloopDiskSide",
+      "theorem": "Topo.MarkedSphere.SurgerySpecifications.nonloopdiskside_proved",
+      "premises": "RelativeTameness, JordanSchoenflies, ArcNonseparation, ProperDiskArcSchoenflies, DiskAlexander"
+    },
+    {
+      "spec": "B: LoopCrossingPush",
+      "theorem": "Topo.MarkedSphere.SurgerySpecifications.loopcrossingpush_proved",
+      "premises": "JordanSchoenflies, ProperDiskArcSchoenflies, DiskAlexander"
+    },
+    {
+      "spec": "C: NonloopCrossingPush",
+      "theorem": "Topo.MarkedSphere.SurgerySpecifications.nonloopcrossingpush_proved",
+      "premises": "JordanSchoenflies, ProperDiskArcSchoenflies, DiskAlexander"
+    }
+  ],
+  "side_subspec_derivations": [
+    {
+      "spec": "WholeIntervalMatching",
+      "theorem": "Topo.MarkedSphere.ArcSurgerySideTaskMatching.wholeIntervalMatching_proved"
+    },
+    {
+      "spec": "InitialCrossingPrefix",
+      "theorem": "Topo.MarkedSphere.ArcSurgerySideSplit.initialCrossingPrefix_proved"
+    },
+    {
+      "spec": "OldArcBoundary",
+      "theorem": "Topo.MarkedSphere.ArcSurgerySideSplit.oldArcBoundary_proved"
+    }
+  ],
+  "retained_classical_name": "Topo.CurveComplexClassical.genus_two_contractible",
+  "retained_classical_binders": [
+    "c1",
+    "c1r",
+    "c3",
+    "c2a",
+    "c2b",
+    "c4i",
+    "c4ls",
+    "c4m",
+    "hS",
+    "hB",
+    "c5e",
+    "c5g",
+    "c5c",
+    "properArc",
+    "alexander",
+    "hm",
+    "hHcone",
+    "hHL",
+    "hMC",
+    "hCC",
+    "hBH",
+    "hDCC",
+    "hOCC",
+    "hE",
+    "hTC",
+    "hSquare",
+    "hPower",
+    "curveG",
+    "curveP",
+    "curveC",
+    "curveA",
+    "curveT",
+    "curveI",
+    "curveB",
+    "curveE",
+    "diskJ",
+    "boundary",
+    "interiorG",
+    "interiorB",
+    "annulusC",
+    "disjointA",
+    "interiorE",
+    "parallel",
+    "closedBaer",
+    "closedSlopes"
+  ],
+  "homeomorph_name": "Topo.CurveComplexMain.genus_two_contractible_of_homeomorph",
+  "discharged_input_names": [
+    "Topo.PLBigonSurgery.DiskAlexander",
+    "Topo.GenusTwoCoverInputs.UnbranchedHomotopyLifting",
+    "Topo.GenusTwoInputs.AnnulusIsotopy",
+    "Topo.StandardSubsurfaceCurves.DiskSchoenflies",
+    "Topo.StandardSubsurfaceCurves.BoundaryPreservation"
+  ],
+  "discharged_derivations": [
+    {
+      "input": "DiskAlexander",
+      "theorem": "Topo.DiskAlexanderScaling.diskAlexander",
+      "premises": "None; unconditional Lean proof."
+    },
+    {
+      "input": "UnbranchedHomotopyLifting",
+      "theorem": "Topo.UnbranchedCoverHomotopyLifting.unbranchedHomotopyLifting",
+      "premises": "None; unconditional Lean proof."
+    },
+    {
+      "input": "AnnulusIsotopy",
+      "theorem": "Topo.AnnulusIsotopyFromBaer.annulusIsotopy_of_closedCurveBaer",
+      "premises": "Retained curveE : GenusTwoInputs.ClosedCurveBaer only."
+    },
+    {
+      "input": "DiskSchoenflies",
+      "theorem": "Topo.DiskSchoenfliesFromSphere.diskSchoenflies_of_jordan",
+      "premises": "Retained c2a : JordanSchoenflies only."
+    },
+    {
+      "input": "BoundaryPreservation",
+      "theorem": "Topo.CappedBoundaryPreservation.boundaryPreservation_of_jordan",
+      "premises": "Retained c2a : JordanSchoenflies only."
+    }
+  ],
+  "new_public_results": [
+    {
+      "name": "Topo.GenusTwo.AnalyticTransitions.spaceAnalyticManifold",
+      "role": "analytic complex manifold for the specified conformalChartedSpace"
+    },
+    {
+      "name": "Topo.GenusTwo.AnalyticTransitions.conformalAtlas_transition_real_det_pos",
+      "role": "positive real derivative determinants of conformal atlas transitions"
+    },
+    {
+      "name": "Topo.GenusTwo.CWCertification.spaceCWComplex",
+      "role": "Mathlib finite CW complex structure on the octagon model"
+    },
+    {
+      "name": "Topo.GenusTwo.CWCertification.standardCW_cell_counts",
+      "role": "CW cell counts 1/4/1"
+    },
+    {
+      "name": "Topo.GenusTwo.OctagonCells.finiteCellDecomposition",
+      "role": "finite octagon cell certificate"
+    },
+    {
+      "name": "Topo.GenusTwo.OctagonCells.eulerCharacteristic_eq",
+      "role": "Euler characteristic -2"
+    },
+    {
+      "name": "Topo.ArcFaceSharpBound.face_card_le_twelve",
+      "role": "sharp conditional A face upper bound 12"
+    },
+    {
+      "name": "Topo.OctahedralTwelveArcFace.arcComplex_maximum_face_size",
+      "role": "conditional A maximum face size 12"
+    },
+    {
+      "name": "Topo.ArcComplexDimension.X_maximum_face_size",
+      "role": "conditional X maximum face size 12, hence dimension 11"
+    },
+    {
+      "name": "Topo.ArcComplexDimension.maximal_iff_triangulation",
+      "role": "conditional X facets are exactly simple triangulations"
+    },
+    {
+      "name": "Topo.ArcComplexDimension.maximal_face_card_eq_twelve",
+      "role": "conditional X facets all have 12 vertices"
+    },
+    {
+      "name": "Topo.CurveComplexMain.genus_two_contractible_of_homeomorph",
+      "role": "40 classical inputs plus a supplied homeomorphism to the octagon model"
+    },
+    {
+      "name": "Topo.ArcFaceSharpBound.stage_twelve_eq_arcComplex",
+      "role": "sharp stage-twelve equality, paper Lemma 8.5(4)"
+    }
+  ]
+}

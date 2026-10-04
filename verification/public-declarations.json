@@ -1,0 +1,418 @@
+[
+  {
+    "name": "CurveCoreVerification.independentDeletion_verified",
+    "role": "independent \u00a76.2 deletion statement"
+  },
+  {
+    "name": "CurveCoreVerification.joinContractible_verified",
+    "role": "independent join statement"
+  },
+  {
+    "name": "CurveCoreVerification.fareyContractible_verified",
+    "role": "independent Farey statement"
+  },
+  {
+    "name": "CurveCoreVerification.puncturedDiskClassification_verified",
+    "role": "independent punctured-disc statement"
+  },
+  {
+    "name": "CurveCoreVerification.ribbonBudget_verified",
+    "role": "independent Budget statement"
+  },
+  {
+    "name": "Topo.BadFiltration.nonempty_strongDeformationRetraction",
+    "role": "abstract stratified retraction"
+  },
+  {
+    "name": "Topo.BadFiltration.twelveStepRetraction",
+    "role": "bound-12 specialization"
+  },
+  {
+    "name": "Topo.BadFiltration.good_contractible",
+    "role": "conditional contractibility transfer"
+  },
+  {
+    "name": "Topo.Budget.Map.budget",
+    "role": "ribbon Budget"
+  },
+  {
+    "name": "Topo.Budget.Map.used_le_four",
+    "role": "six-mark numerical corollary"
+  },
+  {
+    "name": "Topo.Budget.budget_for_stratum",
+    "role": "endpoint-stratum transport"
+  },
+  {
+    "name": "Topo.DiskArc.Geometry.puncturedDisk_class_equiv",
+    "role": "actual punctured-disc path quotient"
+  },
+  {
+    "name": "Topo.DiskArc.Geometry.simpleSpokeClass_equiv",
+    "role": "simple spoke path classes"
+  },
+  {
+    "name": "Topo.DiskArc.Geometry.simpleCore_class_unique",
+    "role": "closed-disc core path classes"
+  },
+  {
+    "name": "Topo.DiskArc.Geometry.simpleSpoke_core_disjoint",
+    "role": "standard local disjointness"
+  },
+  {
+    "name": "Topo.Farey.contractible",
+    "role": "Farey weak realization"
+  },
+  {
+    "name": "Topo.Complex.contractible_join",
+    "role": "contractible joins"
+  },
+  {
+    "name": "Topo.Complex.strongDeformationRetract_deletion",
+    "role": "independent-vertex deletion"
+  },
+  {
+    "name": "Topo.Complex.theorem68",
+    "role": "conditional Farey-link specialization"
+  },
+  {
+    "name": "Topo.DiskArc.Chart.cone",
+    "role": "conditional local chart implication"
+  },
+  {
+    "name": "Topo.Budget.coneHypothesis_of_disk_charts",
+    "role": "conditional Budget-to-filtration interface"
+  },
+  {
+    "name": "Topo.ClassicalInputs.tame_system",
+    "role": "C1 transport"
+  },
+  {
+    "name": "Topo.ClassicalInputs.face_arcSystem",
+    "role": "actual face to graph"
+  },
+  {
+    "name": "Topo.ClassicalInputs.DiskInteriorEndpointIsotopy.global",
+    "role": "corrected C4d local-to-global"
+  },
+  {
+    "name": "Topo.RealRibbon.construct",
+    "role": "C1/C1r/C3 certificate construction"
+  },
+  {
+    "name": "Topo.RealRibbon.Certificate.model_structure",
+    "role": "six structural ribbon fields"
+  },
+  {
+    "name": "Topo.RealRibbon.Certificate.fullDictionary",
+    "role": "full retained graph dictionary"
+  },
+  {
+    "name": "Topo.RealRibbon.Certificate.emptyDictionary",
+    "role": "empty retained graph dictionary"
+  },
+  {
+    "name": "Topo.RealRibbon.Certificate.dictionary_all_subsingleton",
+    "role": "all retained sets for at most one edge"
+  },
+  {
+    "name": "Topo.RealRibbon.Certificate.active_carriers_cover",
+    "role": "general point-set partition"
+  },
+  {
+    "name": "Topo.AmbientIsotopy.extendByIdentity",
+    "role": "proved isotopy extension"
+  },
+  {
+    "name": "Topo.ConditionalCurveContractibility.real_strongDeformationRetraction_X",
+    "role": "retained historical interface: real A to X strong deformation retraction, 15 inputs"
+  },
+  {
+    "name": "Topo.ConditionalCurveContractibility.genus_two_contractible",
+    "role": "superseded intermediate assembly with Proposition 6.1 and filling parameters (26 inputs)"
+  },
+  {
+    "name": "Topo.ConditionalCurveContractibility.real_strongDeformationRetraction_Y0",
+    "role": "retained historical interface: real A to zero stage"
+  },
+  {
+    "name": "Topo.ConditionalCurveContractibility.real_nonempty_strongDeformationRetraction_X",
+    "role": "retained historical interface: propositional retraction existence"
+  },
+  {
+    "name": "Topo.ConditionalCurveContractibility.X_contractible_of_A",
+    "role": "retained historical interface: contractibility transfer for this A"
+  },
+  {
+    "name": "Topo.ConditionalCurveContractibility.conditional_contractibility_chain",
+    "role": "retained historical interface: X, K prime and K contractibility"
+  },
+  {
+    "name": "Topo.ConditionalCurveContractibility.real_budget_for_layer",
+    "role": "retained historical interface: real positive-layer Budget"
+  },
+  {
+    "name": "Topo.ConditionalCurveContractibility.real_coneHypothesis",
+    "role": "retained historical interface: real good-link cones"
+  },
+  {
+    "name": "Topo.ConditionalCurveContractibility.face_card_le_1920",
+    "role": "retained historical interface: uniform bound on every actual A face"
+  },
+  {
+    "name": "Topo.ConditionalCurveContractibility.bad_card_le_1920",
+    "role": "retained historical interface: uniform bad-vertex bound"
+  },
+  {
+    "name": "Topo.CurveComplexMain.strongDeformationRetraction_X",
+    "role": "configured primary sphere retraction"
+  },
+  {
+    "name": "Topo.CurveComplexMain.genus_two_contractible",
+    "role": "main conditional genus-two result; 40 explicit inputs"
+  },
+  {
+    "name": "Topo.CurveComplexContractibility.conditional_contractibility_chain_direct",
+    "role": "retained 34-input direct transfer chain; explicitly receives C1e, C4d, HR, L and N"
+  },
+  {
+    "name": "Topo.ClassicalCurveContractibility.proposition61_of_classical",
+    "role": "Proposition 6.1 assembled in the project"
+  },
+  {
+    "name": "Topo.ClassicalCurveContractibility.actualVertexEquiv",
+    "role": "actual arc/curve vertex equivalence"
+  },
+  {
+    "name": "Topo.CurveComplexContractibility.genus_two_contractible_direct",
+    "role": "retained 34-input direct intermediate interface; receives C1e, C4d, HR, L and N"
+  },
+  {
+    "name": "Topo.CurveComplexContractibility.real_strongDeformationRetraction_X",
+    "role": "retained direct sphere interface with C1e and C4d, 14 inputs"
+  },
+  {
+    "name": "Topo.OpenEdgeFlatness.openEdgeLocalFlatness",
+    "role": "unconditional C1e proof; zero explicit inputs"
+  },
+  {
+    "name": "Topo.TwoPointDiskTwist.diskInteriorEndpointIsotopy_of_schoenflies_braid",
+    "role": "C4d derived from two standard disk inputs"
+  },
+  {
+    "name": "Topo.TwoPointDiskTwist.halfTwistRigidity_of_square_power_schoenflies_braid",
+    "role": "HR derived from four standard disk/twist inputs"
+  },
+  {
+    "name": "Topo.StandardSubsurfaceCurves.incompressibleIsotopy_of_bigon_annulus",
+    "role": "L derived from standard surface inputs"
+  },
+  {
+    "name": "Topo.StandardSubsurfaceCurves.subsurfaceIntersection_of_bigon",
+    "role": "N derived from standard surface inputs"
+  },
+  {
+    "name": "Topo.ClassicalCurveContractibility.genus_two_contractible_of_classical",
+    "role": "superseded intermediate assembly with old based-loop and filling inputs (35 inputs)"
+  },
+  {
+    "name": "Topo.ClassicalCurveContractibility.conditional_contractibility_chain_of_classical",
+    "role": "superseded 35-input transfer chain"
+  },
+  {
+    "name": "Topo.CurveComplexContractibility.real_budget_for_layer",
+    "role": "current real Legal-based positive-layer Budget"
+  },
+  {
+    "name": "Topo.CurveComplexContractibility.real_coneHypothesis",
+    "role": "current real Legal-based good-link cones"
+  },
+  {
+    "name": "Topo.CurveComplexContractibility.face_card_le_1920",
+    "role": "current real Legal-based uniform face bound"
+  },
+  {
+    "name": "Topo.CurveComplexContractibility.bad_card_le_1920",
+    "role": "current real Legal-based uniform bad-vertex bound"
+  },
+  {
+    "name": "Topo.CurveComplexContractibility.real_strongDeformationRetraction_Y0",
+    "role": "current real A to zero-stage retraction, 14 inputs"
+  },
+  {
+    "name": "Topo.CurveComplexContractibility.real_nonempty_strongDeformationRetraction_X",
+    "role": "current propositional sphere-retraction existence, 14 inputs"
+  },
+  {
+    "name": "Topo.CurveComplexContractibility.genus_two_contractible",
+    "role": "retained 43-input intermediate interface; receives derived S explicitly"
+  },
+  {
+    "name": "Topo.CappedTorusBridge.genus_two_contractible_of_closed_torus_single",
+    "role": "alternative 43-input single-premise packaging; equivalent to the two closed-torus premises"
+  },
+  {
+    "name": "Topo.CappedTorusBridge.torusSlopes_of_closedTorus",
+    "role": "S derived by the proved capping/class/intersection bridge; six inputs"
+  },
+  {
+    "name": "Topo.CappedTorusBridge.torusSlopes_nonempty_of_closedTorus",
+    "role": "propositional S derivation"
+  },
+  {
+    "name": "Topo.CappedTorusBridge.closedEquiv",
+    "role": "proved one-holed/closed-torus curve-class equivalence"
+  },
+  {
+    "name": "Topo.CappedTorusBridge.intersection_closed_eq",
+    "role": "proved intrinsic/closed-torus intersection equality"
+  },
+  {
+    "name": "Topo.CappedTorusBridge.exists_representative_avoiding_disk",
+    "role": "closed-torus representatives avoid the entire closed filling disk"
+  },
+  {
+    "name": "Topo.CappedTorusBridge.closedTorusCurveBaer_of_H",
+    "role": "Baer consequence of homotopy-invariant classification"
+  },
+  {
+    "name": "Topo.CappedTorusBridge.closedTorusSlopes_of_H",
+    "role": "classification consequence of the single-premise packaging"
+  },
+  {
+    "name": "Topo.CappedTorusModel.CappedPolygon.standardHomeomorph",
+    "role": "proved capping homeomorphism to the standard torus"
+  },
+  {
+    "name": "Topo.CappedTorusBridge.genus_two_contractible_of_closed_torus",
+    "role": "retained 44-input closed-torus interface with explicit C5s"
+  },
+  {
+    "name": "Topo.PLBigonSurgery.bigonSurgeryWithSpectators_of_classical",
+    "role": "complete C5s derived from three classical disk statements"
+  },
+  {
+    "name": "Topo.MarkedSphere.SurgerySpecifications.contractible_of_specs",
+    "role": "Hatcher reduction: three geometric work specifications imply contractibility; all geometric specifications proved internally"
+  },
+  {
+    "name": "Topo.MarkedSphere.SurgerySpecifications.loopcrossingpush_proved",
+    "role": "geometric specification B proved"
+  },
+  {
+    "name": "Topo.MarkedSphere.SurgerySpecifications.nonloopcrossingpush_proved",
+    "role": "geometric specification C proved"
+  },
+  {
+    "name": "Topo.MarkedSphere.JointMinimalPosition.joint_minimal_representatives",
+    "role": "joint minimal representatives from the finite simultaneous-position input"
+  },
+  {
+    "name": "Topo.CurveComplexMain.hatcher_contractible",
+    "role": "contractibility of the actual A derived internally"
+  },
+  {
+    "name": "Topo.MarkedSphere.SurgerySpecifications.nonloopdiskside_proved",
+    "role": "geometric specification A proved internally"
+  },
+  {
+    "name": "Topo.MarkedSphere.ArcSurgerySideTaskMatching.wholeIntervalMatching_proved",
+    "role": "proved geometric sub-specification: WholeIntervalMatching"
+  },
+  {
+    "name": "Topo.MarkedSphere.ArcSurgerySideSplit.initialCrossingPrefix_proved",
+    "role": "proved geometric sub-specification: InitialCrossingPrefix"
+  },
+  {
+    "name": "Topo.MarkedSphere.ArcSurgerySideSplit.oldArcBoundary_proved",
+    "role": "proved geometric sub-specification: OldArcBoundary"
+  },
+  {
+    "name": "Topo.CurveComplexTextbook.genus_two_contractible_of_closed_torus_and_surgery",
+    "role": "retained preparation 45-input theorem; Hatcher remains explicit here"
+  },
+  {
+    "name": "Topo.CurveComplexClassical.hatcher_contractible_of_disk_side",
+    "role": "intermediate 11-input interface; receives the proved disk-side specification"
+  },
+  {
+    "name": "Topo.CurveComplexClassical.genus_two_contractible_of_disk_side",
+    "role": "intermediate 46-input interface; receives the proved disk-side specification"
+  },
+  {
+    "name": "Topo.CurveComplexClassical.genus_two_contractible",
+    "role": "retained 45-input classical assembly; five independently supplied inputs are discharged in the new main"
+  },
+  {
+    "name": "Topo.DiskAlexanderScaling.diskAlexander",
+    "role": "formerly independent input now derived: DiskAlexander"
+  },
+  {
+    "name": "Topo.UnbranchedCoverHomotopyLifting.unbranchedHomotopyLifting",
+    "role": "formerly independent input now derived: UnbranchedHomotopyLifting"
+  },
+  {
+    "name": "Topo.AnnulusIsotopyFromBaer.annulusIsotopy_of_closedCurveBaer",
+    "role": "formerly independent input now derived: AnnulusIsotopy"
+  },
+  {
+    "name": "Topo.DiskSchoenfliesFromSphere.diskSchoenflies_of_jordan",
+    "role": "formerly independent input now derived: DiskSchoenflies"
+  },
+  {
+    "name": "Topo.CappedBoundaryPreservation.boundaryPreservation_of_jordan",
+    "role": "formerly independent input now derived: BoundaryPreservation"
+  },
+  {
+    "name": "Topo.GenusTwo.AnalyticTransitions.spaceAnalyticManifold",
+    "role": "analytic complex manifold for the specified conformalChartedSpace"
+  },
+  {
+    "name": "Topo.GenusTwo.AnalyticTransitions.conformalAtlas_transition_real_det_pos",
+    "role": "positive real derivative determinants of conformal atlas transitions"
+  },
+  {
+    "name": "Topo.GenusTwo.CWCertification.spaceCWComplex",
+    "role": "Mathlib finite CW complex structure on the octagon model"
+  },
+  {
+    "name": "Topo.GenusTwo.CWCertification.standardCW_cell_counts",
+    "role": "CW cell counts 1/4/1"
+  },
+  {
+    "name": "Topo.GenusTwo.OctagonCells.finiteCellDecomposition",
+    "role": "finite octagon cell certificate"
+  },
+  {
+    "name": "Topo.GenusTwo.OctagonCells.eulerCharacteristic_eq",
+    "role": "Euler characteristic -2"
+  },
+  {
+    "name": "Topo.ArcFaceSharpBound.face_card_le_twelve",
+    "role": "sharp conditional A face upper bound 12"
+  },
+  {
+    "name": "Topo.OctahedralTwelveArcFace.arcComplex_maximum_face_size",
+    "role": "conditional A maximum face size 12"
+  },
+  {
+    "name": "Topo.ArcComplexDimension.X_maximum_face_size",
+    "role": "conditional X maximum face size 12, hence dimension 11"
+  },
+  {
+    "name": "Topo.ArcComplexDimension.maximal_iff_triangulation",
+    "role": "conditional X facets are exactly simple triangulations"
+  },
+  {
+    "name": "Topo.ArcComplexDimension.maximal_face_card_eq_twelve",
+    "role": "conditional X facets all have 12 vertices"
+  },
+  {
+    "name": "Topo.CurveComplexMain.genus_two_contractible_of_homeomorph",
+    "role": "40 classical inputs plus a supplied homeomorphism to the octagon model"
+  },
+  {
+    "name": "Topo.ArcFaceSharpBound.stage_twelve_eq_arcComplex",
+    "role": "sharp stage-twelve equality, paper Lemma 8.5(4)"
+  }
+]

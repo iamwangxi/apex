@@ -1,0 +1,4 @@
+# Keep the published package bytes on checkout, including on Windows.
+p01-seifert-surfaces/** -text
+p02-curve-complex/** -text
+p03-convex-nivat/** -text

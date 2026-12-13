@@ -1,0 +1,56 @@
+name: Python evidence
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'p01-seifert-surfaces/**'
+      - 'p02-curve-complex/**'
+      - 'p03-convex-nivat/**'
+      - '.github/workflows/python-evidence.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  reproduce:
+    name: ${{ matrix.package.name }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        package:
+          - name: P01 Graph links
+            directory: p01-seifert-surfaces/links/fibred-and-graph-links
+            script: scripts/run_all.py
+          - name: P01 Parallel links
+            directory: p01-seifert-surfaces/links/parallel-families
+            script: scripts/verify_package.py
+          - name: P02 Budget certificates
+            directory: p02-curve-complex/budget-validation
+            script: code/verify_certificates.py
+          - name: P02 Connectivity
+            directory: p02-curve-complex/connectivity/plus-one
+            script: scripts/run_checks.py
+          - name: P03 Theorem A
+            directory: p03-convex-nivat/theorem-a-validation
+            script: code/verify_all.py
+          - name: P03 Complementary bounds
+            directory: p03-convex-nivat/complementary-bounds
+            script: 复跑.py
+          - name: P03 Star asymptotics
+            directory: p03-convex-nivat/star-asymptotics
+            script: scripts/verify.py
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Replay package evidence
+        working-directory: ${{ matrix.package.directory }}
+        env:
+          EVIDENCE_SCRIPT: ${{ matrix.package.script }}
+          PYTHONUTF8: '1'
+        run: python -B "$EVIDENCE_SCRIPT"

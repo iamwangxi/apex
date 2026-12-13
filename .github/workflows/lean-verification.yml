@@ -1,0 +1,48 @@
+name: Lean verification
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: ${{ matrix.project.name }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        project:
+          - name: P01 Seifert Theorem B
+            directory: p01-seifert-surfaces/exchange/theorem-b-lean
+            artifact: p01-theorem-b
+          - name: P02 Curve complex v1
+            directory: p02-curve-complex/lean/v1
+            artifact: p02-curve-complex-v1
+          - name: P02 Curve complex v2
+            directory: p02-curve-complex/lean/v2
+            artifact: p02-curve-complex-v2
+    defaults:
+      run:
+        working-directory: ${{ matrix.project.directory }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Elan
+        run: |
+          curl --proto '=https' --tlsv1.2 -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Fetch locked Mathlib cache
+        run: lake exe cache get
+      - name: Verify Lean build, theorem types, and axioms
+        run: python3 verification/verify.py
+      - name: Upload verification results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: verification-${{ matrix.project.artifact }}
+          path: ${{ matrix.project.directory }}/verification/results/

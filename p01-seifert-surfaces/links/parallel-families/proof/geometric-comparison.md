@@ -8,8 +8,8 @@ This page checks the two-opposite-parallel specialization of [Definition 1.1](ob
 
 We use **[CW, Part 7, Theorem D]**, the component-wall comparison in the public repository `iamwangxi/apex-p01-seifert-fibred-links`, commit `f6f44253f2ed539a74bf4cfdc99fed299e386546`:
 
-- [Statement: `proof/part7.md`, Part 7, page 1, §1](https://github.com/iamwangxi/apex-p01-seifert-fibred-links/blob/f6f44253f2ed539a74bf4cfdc99fed299e386546/proof/part7.md#1-objects-and-statements).
-- [Proof and source ranges: `proof/part7-2.md`, Part 7, page 2, §9](https://github.com/iamwangxi/apex-p01-seifert-fibred-links/blob/f6f44253f2ed539a74bf4cfdc99fed299e386546/proof/part7-2.md#9-a-component-wall-retraction-independent-of-jsj-slices).
+- [Statement: `proof/part7.md`, Part 7, page 1, §1](https://github.com/iamwangxi/apex/blob/f6f44253f2ed539a74bf4cfdc99fed299e386546/proof/part7.md#1-objects-and-statements).
+- [Proof and source ranges: `proof/part7-2.md`, Part 7, page 2, §9](https://github.com/iamwangxi/apex/blob/f6f44253f2ed539a74bf4cfdc99fed299e386546/proof/part7-2.md#9-a-component-wall-retraction-independent-of-jsj-slices).
 
 **Cited comparison theorem.** For every nonempty oriented non-split link in the three-sphere, on the full reduced all-incompressible spanning vertex set, the identity on vertices gives a simplicial inclusion of the cyclic-distance flag complex into the original geometric disjointness complex. Its realization is a strong deformation retract. Neither graph-manifold structure nor tautness is a hypothesis.
 

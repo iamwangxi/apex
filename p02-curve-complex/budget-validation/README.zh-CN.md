@@ -4,11 +4,11 @@
 
 这个聚焦的资料包支持对 Apex Intelligence 的 [*亏格二情形下，两两至多相交一次的曲线所构成的复形是可缩的*](https://math.apexin.net/papers/curve-complex-genus-two.pdf)（日期为 2026 年九月 11 日）中的引理 9.11、9.14、9.15 和推论 9.16 进行有限核查。推论 9.13 也作为辅助谓词接受检验。目标 PDF 共 35 页，SHA-256 为 `d1eadd01f94e9af17ee9f5fb2ee1b05b326430f37296309fd9417340ea366fd4`。
 
-本工作的贡献是穷举式组合核查及其可复现性证据。本文不将原论文中的预算陈述和标准曲面拓扑输入主张为新定理。投稿正文的版本为 **v1.3**；它引用了 [apex-p02-budget-validation](https://github.com/iamwangxi/apex-p02-budget-validation) 的 **v1.2** 仓库快照。`v1.2` 标签固定了该快照。后续正文或文档改动需要新的提交和新版本；不得移动现有标签。
+本工作的贡献是穷举式组合核查及其可复现性证据。本文不将原论文中的预算陈述和标准曲面拓扑输入主张为新定理。投稿正文 **v1.3** 引用[原仓库 **v1.2** 快照](https://github.com/iamwangxi/apex/tree/p02-budget-validation/v1.2)，在合并仓库中保留为标签 `p02-budget-validation/v1.2`。
 
 ## 内容
 
-- 投稿正文：[英文原文](proof/submission.md)及[中文译文](proof/submission.zh-CN.md)。英文原文与另行维护的官方表单版 Markdown 字节完全一致，包含完整的有限重建规范和 AI 披露。其第一行是拟用标题，其余文字是投稿正文。文中将仓库 URL 和 `v1.2` 快照与投稿版本 `v1.3` 分别标明。
+- 投稿正文的[英文版](proof/submission.md)与[中文译文](proof/submission.zh-CN.md)包含完整的有限重建规范和 AI 披露。[v1.2 快照中的英文正文](https://github.com/iamwangxi/apex/blob/p02-budget-validation/v1.2/proof/submission.md)逐字节保留官方表单版 Markdown。
 - [复现说明](REPRODUCE.zh-CN.md)：可执行命令、预期数量，以及快速完整性检查与全面重新计算之间的区别。
 - [打包与来源说明](PACKAGING.zh-CN.md)：提取范围及未改动科学文件的验证。
 - [代码](code/)：宿主生成、独立宿主比较、区域谓词、枚举、记录检查和审计工具，以及两个分别编写的跨模型检查（`claude_host_census.py`、`claude_budget_check.py`）。

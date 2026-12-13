@@ -22,7 +22,7 @@ X(L)\subseteq Y(L),\qquad
 
 顶点为紧致、定向、逐分量不可压、无闭分量的生成系统的普通环境同痕类；每个实际带标签边界环面使用一次。允许不连通与任意亏格，边界可在其环面上移动，同痕从恒等开始。$`X`$ 使用一个总链接类覆盖中**整个开补域**的最小宽度一给边，再取旗完成；$`Y`$ 要求完整代表同时不交，定义中不补旗。框架非零时实际边界须含链接修正，详见[主定理](proof/main-theorem.md)。
 
-第一箭头引用公开数学结果 [CW, Part 7, Theorem D](https://github.com/iamwangxi/apex-p01-seifert-fibred-links/blob/f6f44253f2ed539a74bf4cfdc99fed299e386546/proof/part7.md#1-objects-and-statements)，固定提交 `f6f44253f2ed539a74bf4cfdc99fed299e386546`。各证明页核对非分裂性、完整顶点、覆盖和边界约定。该比较本身不提供可缩性；先把 $`X`$ 收缩到已识别的 taut 终点，再使用 PS Theorem 1.1。拼接全程固定 $`MS(L)`$。
+第一箭头引用公开数学结果 [CW, Part 7, Theorem D](https://github.com/iamwangxi/apex/blob/f6f44253f2ed539a74bf4cfdc99fed299e386546/proof/part7.md#1-objects-and-statements)，固定提交 `f6f44253f2ed539a74bf4cfdc99fed299e386546`。各证明页核对非分裂性、完整顶点、覆盖和边界约定。该比较本身不提供可缩性；先把 $`X`$ 收缩到已识别的 taut 终点，再使用 PS Theorem 1.1。拼接全程固定 $`MS(L)`$。
 
 ## 与原论文的关系
 

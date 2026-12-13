@@ -62,7 +62,7 @@ cd apex
 
 三个 Lean 工程各自使用包内的 `lean-toolchain` 和 `lake-manifest.json` 锁定版本。GitHub Actions 在 Ubuntu 上运行 [Lean 验证](.github/workflows/lean-verification.yml) 和 [Python 证据复跑](.github/workflows/python-evidence.yml)。带 `MANIFEST.sha256` 的研究包可以在其目录运行 `sha256sum -c MANIFEST.sha256` 或 `shasum -a 256 -c MANIFEST.sha256` 校验发布文件。
 
-互补下界包的 `复跑.py` 还检查投稿字数。当前 GitHub 公式版正文为 20,841 个 UTF-16 单元，超过该脚本的 20,000 上限。历史标签 `p03-nivat-complementary-bounds/v1.0` 的正文为 19,846 个单元。上表的两个检查器可直接复跑当前包的数学证据。
+互补下界包的 `复跑.py` 还检查投稿字数。当前 GitHub 公式版正文为 20,851 个 UTF-16 单元，超过该脚本的 20,000 上限。历史标签 `p03-nivat-complementary-bounds/v1.0` 的正文为 19,846 个单元。上表的两个检查器可直接复跑当前包的数学证据。
 
 ## 版本、引用与许可
 

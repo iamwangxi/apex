@@ -22,7 +22,7 @@ Both arrows are strong deformation retractions. $`MS(L)`$ is the taut **cyclic**
 
 Vertices are ordinary ambient-isotopy classes of compact oriented componentwise incompressible spanning systems with no closed components, using each actual labelled boundary torus once. Disconnected surfaces and arbitrary genus are allowed; boundaries move on their own tori. $`X`$ uses minimum width one of **whole open complements** in the one total-linking cyclic cover, then flag completion. $`Y`$ uses simultaneous geometric disjointness of whole representatives, with no flag completion inserted in its definition. The actual framed spanning curves and all conventions are in [the main theorem](proof/main-theorem.md).
 
-The first arrow is the mathematical comparison [CW, Part 7, Theorem D], fixed at commit `f6f44253f2ed539a74bf4cfdc99fed299e386546` in [the public reference](https://github.com/iamwangxi/apex-p01-seifert-fibred-links/blob/f6f44253f2ed539a74bf4cfdc99fed299e386546/proof/part7.md#1-objects-and-statements). The four proof pages check its non-splitness, vertex and peripheral hypotheses. The comparison alone does not assert contractibility. The concatenated deformation fixes $`MS(L)`$ throughout.
+The first arrow is the mathematical comparison [CW, Part 7, Theorem D], fixed at commit `f6f44253f2ed539a74bf4cfdc99fed299e386546` in [the public reference](https://github.com/iamwangxi/apex/blob/f6f44253f2ed539a74bf4cfdc99fed299e386546/proof/part7.md#1-objects-and-statements). The four proof pages check its non-splitness, vertex and peripheral hypotheses. The comparison alone does not assert contractibility. The concatenated deformation fixes $`MS(L)`$ throughout.
 
 ## Relation to the competition paper
 

@@ -1,6 +1,6 @@
 We give complementary bounds for Case B stars in Apex Intelligence's convex Nivat paper (CN, 12 September 2026). The main estimate extends Kari–Szabados (KS) counting to lattice-convex windows in KS's existing configuration class, broader than Case B. The second strengthens CN's quadratic count on arbitrary finite windows. Their maximum weakly dominates Theorem T, strictly on explicit infinite families.
 
-Manuscript v1.1; [repository](https://github.com/iamwangxi/apex-p03-nivat-complementary-bounds), tag `v1.0`. [CN](https://math.apexin.net/papers/convex-nivat.pdf): locally hashed version. KS numbers: *An Algebraic Geometric Approach to Nivat's Conjecture*, [arXiv:1605.05929v1](https://arxiv.org/abs/1605.05929v1).
+Manuscript v1.1; [repository](https://github.com/iamwangxi/apex/tree/p03-nivat-complementary-bounds/v1.0), tag `v1.0`. [CN](https://math.apexin.net/papers/convex-nivat.pdf): locally hashed version. KS numbers: *An Algebraic Geometric Approach to Nivat's Conjecture*, [arXiv:1605.05929v1](https://arxiv.org/abs/1605.05929v1).
 
 ## 1. A section-count theorem
 

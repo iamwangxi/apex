@@ -4,11 +4,11 @@
 
 This focused package supports a finite audit of Lemmas 9.11, 9.14, 9.15 and Corollary 9.16 of Apex Intelligence's [*The complex of curves pairwise intersecting at most once is contractible in genus two*](https://math.apexin.net/papers/curve-complex-genus-two.pdf), dated 11 September 2026. Corollary 9.13 is also checked as an auxiliary predicate. The target PDF has 35 pages and SHA-256 `d1eadd01f94e9af17ee9f5fb2ee1b05b326430f37296309fd9417340ea366fd4`.
 
-The contribution is the exhaustive combinatorial audit and its reproducibility evidence. The paper's Budget statements and standard surface-topology inputs are not claimed as new theorems. The submission text is version **v1.3**; it cites repository snapshot **v1.2** of [apex-p02-budget-validation](https://github.com/iamwangxi/apex-p02-budget-validation). The `v1.2` tag fixes that snapshot. Later text or documentation changes require a new commit and a new version; the existing tag must not be moved.
+The contribution is the exhaustive combinatorial audit and its reproducibility evidence. The paper's Budget statements and standard surface-topology inputs are not claimed as new theorems. Submission text **v1.3** cites [the original repository snapshot **v1.2**](https://github.com/iamwangxi/apex/tree/p02-budget-validation/v1.2), retained under the consolidated tag `p02-budget-validation/v1.2`.
 
 ## Contents
 
-- [Submission text](proof/submission.md): the exact bytes of the separately maintained official-form Markdown, including the full finite reconstruction specification and AI disclosure. Its first line is the proposed title; the remaining text is the submission body. It identifies the repository URL and the `v1.2` snapshot separately from submission version `v1.3`.
+- [Submission text](proof/submission.md) includes the full finite reconstruction specification and AI disclosure. The [v1.2 snapshot of the English submission](https://github.com/iamwangxi/apex/blob/p02-budget-validation/v1.2/proof/submission.md) preserves the official-form Markdown byte for byte.
 - [Reproduction instructions](REPRODUCE.md): executable commands, expected counts and the distinction between quick integrity checks and full recomputation.
 - [Packaging and provenance](PACKAGING.md): the extraction boundary and verification of unchanged scientific files.
 - [Code](code/): host generation, independent host comparison, region predicates, enumeration, record inspection and audit utilities, plus two separately written cross-model checks (`claude_host_census.py`, `claude_budget_check.py`).

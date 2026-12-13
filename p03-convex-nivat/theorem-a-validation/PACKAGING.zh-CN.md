@@ -2,7 +2,7 @@
 
 # 打包、来源与审阅边界
 
-配套归档 [GitHub v1.1](https://github.com/iamwangxi/apex-p03-nivat-theorem-a-validation/tree/v1.1) 的正文版本为 `v1.2`，保存在 `proof/submission.md`。尚未向悬赏平台提交表单。Claude（Opus 5.5）依据论文独立重推了上游链的五个关键接口，未发现错误，但未逐行核对本稿。
+配套归档 [GitHub v1.1](https://github.com/iamwangxi/apex/tree/p03-nivat-theorem-a-validation/v1.1) 的正文版本为 `v1.2`，保存在 `proof/submission.md`。尚未向悬赏平台提交表单。Claude（Opus 5.5）依据论文独立重推了上游链的五个关键接口，未发现错误，但未逐行核对本稿。
 
 v1.1 只修正配套文件中的核对状态句，数学内容与证书不变，v1.0 保留不动。
 
@@ -22,7 +22,7 @@ Claude Opus 5.5 此前审阅了模块并复跑历史验收入口；该审阅未�
 
 ## 双语文档与完整性
 
-`README.md`、`REPRODUCE.md`、`PACKAGING.md`、`proof/upstream-proof.md`、`proof/expanded-proof.md`、`proof/appendix-c-audit.md`、`proof/submission.md` 和 `certificates/global-configurations.md` 各配 `.zh-CN.md` 对应版本。英文为准。双语比较排除导航行，按顺序比较公式、行内代码、代码块、链接目标和数字，同时进行语义复核。英文投稿稿没有导航行，须与外部源稿逐字节一致。
+`README.md`、`REPRODUCE.md`、`PACKAGING.md`、`proof/upstream-proof.md`、`proof/expanded-proof.md`、`proof/appendix-c-audit.md`、`proof/submission.md` 和 `certificates/global-configurations.md` 各配 `.zh-CN.md` 对应版本。英文为准。双语比较排除导航行，按顺序比较公式、行内代码、代码块、链接目标和数字，同时进行语义复核。v1.1 快照中的英文投稿稿没有导航行，与外部源稿逐字节一致。
 
 `MANIFEST.sha256` 覆盖除自身以外的全部发布文件。验收输出在发布清单之外保存。不包含环境、缓存、第三方 PDF 或对话。本地发布脚本仅复制 manifest 所列文件，校验哈希并扫描敏感信息。发布、匿名获取核验和表单提交是独立操作。
 

@@ -39,7 +39,7 @@ jobs:
             script: code/verify_all.py
           - name: P03 Complementary bounds
             directory: p03-convex-nivat/complementary-bounds
-            script: 复跑.py
+            complementary: true
           - name: P03 Star asymptotics
             directory: p03-convex-nivat/star-asymptotics
             script: scripts/verify.py
@@ -49,8 +49,19 @@ jobs:
         with:
           python-version: '3.12'
       - name: Replay package evidence
+        if: ${{ matrix.package.script }}
         working-directory: ${{ matrix.package.directory }}
         env:
           EVIDENCE_SCRIPT: ${{ matrix.package.script }}
           PYTHONUTF8: '1'
         run: python -B "$EVIDENCE_SCRIPT"
+      - name: Replay complementary-bound certificates
+        if: ${{ matrix.package.complementary }}
+        working-directory: ${{ matrix.package.directory }}
+        env:
+          PYTHONUTF8: '1'
+        run: |
+          sha256sum -c MANIFEST.sha256
+          python -B 检查器/独立重建检查.py
+          python -B 检查器/障碍与无限族检查.py
+          sha256sum -c MANIFEST.sha256

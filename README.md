@@ -57,10 +57,12 @@ cd apex
 | P02 · 曲线复形 Lean v2 | 安装 Elan 后运行 `lake exe cache get` 和 `python3 verification/verify.py`。[构建说明](p02-curve-complex/lean/v2/README.md#build-and-verification) |
 | P02 · 六点 Budget 证书 | `python3 -B code/verify_certificates.py`。[完整复跑](p02-curve-complex/budget-validation/REPRODUCE.zh-CN.md) |
 | P03 · Theorem A 证书 | `python3 -B code/verify_all.py`。[完整复跑](p03-convex-nivat/theorem-a-validation/REPRODUCE.zh-CN.md) |
-| P03 · 互补下界 | `python3 -B 复跑.py`。[复跑说明](p03-convex-nivat/complementary-bounds/复跑说明.md) |
+| P03 · 互补下界 | 分别运行 `python3 -B 检查器/独立重建检查.py` 和 `python3 -B 检查器/障碍与无限族检查.py`。[复跑说明](p03-convex-nivat/complementary-bounds/复跑说明.md) |
 | P03 · 星形配置的渐近计算 | `python3 -B scripts/verify.py`。[计算说明](p03-convex-nivat/star-asymptotics/README.md#reproducing-the-computations) |
 
 三个 Lean 工程各自使用包内的 `lean-toolchain` 和 `lake-manifest.json` 锁定版本。GitHub Actions 在 Ubuntu 上运行 [Lean 验证](.github/workflows/lean-verification.yml) 和 [Python 证据复跑](.github/workflows/python-evidence.yml)。带 `MANIFEST.sha256` 的研究包可以在其目录运行 `sha256sum -c MANIFEST.sha256` 或 `shasum -a 256 -c MANIFEST.sha256` 校验发布文件。
+
+互补下界包的 `复跑.py` 还检查投稿字数。当前 GitHub 公式版正文为 20,841 个 UTF-16 单元，超过该脚本的 20,000 上限。历史标签 `p03-nivat-complementary-bounds/v1.0` 的正文为 19,846 个单元。上表的两个检查器可直接复跑当前包的数学证据。
 
 ## 版本、引用与许可
 

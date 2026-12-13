@@ -1,0 +1,363 @@
+{
+  "braid_arc_orbit": {
+    "arbitrary_word_negative_control": true,
+    "depth": 6,
+    "embedded_arc_classes": 729,
+    "maximum_free_word_length": 478,
+    "profiles": [
+      {
+        "distinct_orbifold_conjugacy_classes": 729,
+        "in_S3_family": true,
+        "minimum_cyclic_syllable_length": 2,
+        "orders": [
+          2,
+          3
+        ]
+      },
+      {
+        "distinct_orbifold_conjugacy_classes": 729,
+        "in_S3_family": true,
+        "minimum_cyclic_syllable_length": 2,
+        "orders": [
+          2,
+          5
+        ]
+      },
+      {
+        "distinct_orbifold_conjugacy_classes": 729,
+        "in_S3_family": true,
+        "minimum_cyclic_syllable_length": 2,
+        "orders": [
+          2,
+          7
+        ]
+      },
+      {
+        "distinct_orbifold_conjugacy_classes": 729,
+        "in_S3_family": true,
+        "minimum_cyclic_syllable_length": 2,
+        "orders": [
+          3,
+          4
+        ]
+      },
+      {
+        "distinct_orbifold_conjugacy_classes": 729,
+        "in_S3_family": true,
+        "minimum_cyclic_syllable_length": 2,
+        "orders": [
+          3,
+          5
+        ]
+      },
+      {
+        "distinct_orbifold_conjugacy_classes": 729,
+        "in_S3_family": true,
+        "minimum_cyclic_syllable_length": 2,
+        "orders": [
+          4,
+          5
+        ]
+      },
+      {
+        "distinct_orbifold_conjugacy_classes": 729,
+        "in_S3_family": true,
+        "minimum_cyclic_syllable_length": 2,
+        "orders": [
+          5,
+          7
+        ]
+      },
+      {
+        "distinct_orbifold_conjugacy_classes": 729,
+        "in_S3_family": false,
+        "minimum_cyclic_syllable_length": 2,
+        "orders": [
+          2,
+          2
+        ]
+      }
+    ],
+    "scope": "pure braid squares on cone/cone/actual holes; endpoint-free arcs"
+  },
+  "closed_double_profiles": [
+    {
+      "actual_boundaries": 2,
+      "degree": 2,
+      "orders": [
+        2
+      ],
+      "surface_genus": 2
+    },
+    {
+      "actual_boundaries": 2,
+      "degree": 3,
+      "orders": [
+        3
+      ],
+      "surface_genus": 3
+    },
+    {
+      "actual_boundaries": 2,
+      "degree": 7,
+      "orders": [
+        7
+      ],
+      "surface_genus": 7
+    },
+    {
+      "actual_boundaries": 2,
+      "degree": 6,
+      "orders": [
+        2,
+        3
+      ],
+      "surface_genus": 8
+    },
+    {
+      "actual_boundaries": 2,
+      "degree": 10,
+      "orders": [
+        2,
+        5
+      ],
+      "surface_genus": 14
+    },
+    {
+      "actual_boundaries": 2,
+      "degree": 12,
+      "orders": [
+        3,
+        4
+      ],
+      "surface_genus": 18
+    },
+    {
+      "actual_boundaries": 2,
+      "degree": 35,
+      "orders": [
+        5,
+        7
+      ],
+      "surface_genus": 59
+    },
+    {
+      "actual_boundaries": 4,
+      "degree": 1,
+      "orders": [],
+      "surface_genus": 3
+    },
+    {
+      "actual_boundaries": 4,
+      "degree": 2,
+      "orders": [
+        2
+      ],
+      "surface_genus": 6
+    },
+    {
+      "actual_boundaries": 4,
+      "degree": 3,
+      "orders": [
+        3
+      ],
+      "surface_genus": 9
+    },
+    {
+      "actual_boundaries": 4,
+      "degree": 7,
+      "orders": [
+        7
+      ],
+      "surface_genus": 21
+    },
+    {
+      "actual_boundaries": 4,
+      "degree": 6,
+      "orders": [
+        2,
+        3
+      ],
+      "surface_genus": 20
+    },
+    {
+      "actual_boundaries": 4,
+      "degree": 10,
+      "orders": [
+        2,
+        5
+      ],
+      "surface_genus": 34
+    },
+    {
+      "actual_boundaries": 4,
+      "degree": 12,
+      "orders": [
+        3,
+        4
+      ],
+      "surface_genus": 42
+    },
+    {
+      "actual_boundaries": 4,
+      "degree": 35,
+      "orders": [
+        5,
+        7
+      ],
+      "surface_genus": 129
+    },
+    {
+      "actual_boundaries": 6,
+      "degree": 1,
+      "orders": [],
+      "surface_genus": 5
+    },
+    {
+      "actual_boundaries": 6,
+      "degree": 2,
+      "orders": [
+        2
+      ],
+      "surface_genus": 10
+    },
+    {
+      "actual_boundaries": 6,
+      "degree": 3,
+      "orders": [
+        3
+      ],
+      "surface_genus": 15
+    },
+    {
+      "actual_boundaries": 6,
+      "degree": 7,
+      "orders": [
+        7
+      ],
+      "surface_genus": 35
+    },
+    {
+      "actual_boundaries": 6,
+      "degree": 6,
+      "orders": [
+        2,
+        3
+      ],
+      "surface_genus": 32
+    },
+    {
+      "actual_boundaries": 6,
+      "degree": 10,
+      "orders": [
+        2,
+        5
+      ],
+      "surface_genus": 54
+    },
+    {
+      "actual_boundaries": 6,
+      "degree": 12,
+      "orders": [
+        3,
+        4
+      ],
+      "surface_genus": 66
+    },
+    {
+      "actual_boundaries": 6,
+      "degree": 35,
+      "orders": [
+        5,
+        7
+      ],
+      "surface_genus": 199
+    },
+    {
+      "actual_boundaries": 8,
+      "degree": 1,
+      "orders": [],
+      "surface_genus": 7
+    },
+    {
+      "actual_boundaries": 8,
+      "degree": 2,
+      "orders": [
+        2
+      ],
+      "surface_genus": 14
+    },
+    {
+      "actual_boundaries": 8,
+      "degree": 3,
+      "orders": [
+        3
+      ],
+      "surface_genus": 21
+    },
+    {
+      "actual_boundaries": 8,
+      "degree": 7,
+      "orders": [
+        7
+      ],
+      "surface_genus": 49
+    },
+    {
+      "actual_boundaries": 8,
+      "degree": 6,
+      "orders": [
+        2,
+        3
+      ],
+      "surface_genus": 44
+    },
+    {
+      "actual_boundaries": 8,
+      "degree": 10,
+      "orders": [
+        2,
+        5
+      ],
+      "surface_genus": 74
+    },
+    {
+      "actual_boundaries": 8,
+      "degree": 12,
+      "orders": [
+        3,
+        4
+      ],
+      "surface_genus": 90
+    },
+    {
+      "actual_boundaries": 8,
+      "degree": 35,
+      "orders": [
+        5,
+        7
+      ],
+      "surface_genus": 269
+    }
+  ],
+  "jordan": {
+    "normal_form": "Z^(n-1) plus direct sum C_q; eliminate d_n",
+    "partitions": 8500,
+    "peripheral_tests": 62600
+  },
+  "limitations": [
+    "Does not prove class minimum over arbitrary ambient isotopies.",
+    "Does not prove Schultens Proposition 25 or PS Proposition 3.2.",
+    "No finite enumeration proves exhaustive Seifert classification.",
+    "No author checker was executed or imported."
+  ],
+  "script_sha256": "4767682fd515472f2778f2965b74047b48286336ecda3509448f0509b70ec108",
+  "source_sha256": {
+    "proof/class-distance.md": "7786c09aa26cffc8ab12099fe78b9e952537aed13721adda19e425c901adb2cc",
+    "proof/classification.md": "5010c4f0def364c117112452b31a2644079dd606793e93f14dded88885a3c551",
+    "proof/objects.md": "b4106c525cc9e331bba0c54175ef7c52034e6c176fb342fd13be26f8d406c2fb",
+    "proof/two-boundaries.md": "fc075657bdfeea444f3019378c8975f2687cb5d28d20be2e6eec354e927afd83",
+    "proof/vertex-bijection.md": "a9c2ed3586ffd6fad80f9e085fd7b72ea9443b08668e412c81afdeddad236388"
+  },
+  "status": "bounded independent diagnostics passed"
+}

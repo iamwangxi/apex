@@ -1,0 +1,131 @@
+{
+  "counts": {
+    "edge_expectation_checks": 46442,
+    "exact_simplex_recovery": 2970,
+    "gluing_matrix_checks": 5,
+    "maximal_four_simplices": 6,
+    "nonempty_true_simplices": 103,
+    "oriented_linking_rows": 8,
+    "positive_threshold_intervals": 81182,
+    "rational_product_flows": 2025,
+    "reference_pair_comparisons": 18225,
+    "rounded_output_pair_checks": 109201,
+    "spherical_region_euler_checks": 17,
+    "threshold_values_including_zero": 81182,
+    "zero_face_component_quotients": 9090,
+    "zero_face_support_pairs": 10201
+  },
+  "limits": [
+    "Does not prove essentiality or simultaneous verticalisation of arbitrary surfaces.",
+    "Does not prove the unrestricted isotopy comparison or PS simplified intersection.",
+    "Does not verify the infinite finite-template argument or contractibility.",
+    "No assertion about a nonempty JSJ-trace carrier."
+  ],
+  "proof_sha256": {
+    "proof/class-distance.md": "7786c09aa26cffc8ab12099fe78b9e952537aed13721adda19e425c901adb2cc",
+    "proof/classification.md": "5010c4f0def364c117112452b31a2644079dd606793e93f14dded88885a3c551",
+    "proof/contractibility.md": "69b9ee62a2bfa5c620ec24cfb26012ec305f28c4d887bc6c0c4ced581df165b4",
+    "proof/double-cone-example.md": "90fbd75a8d79f834b336bef20bc941b95da88d471c891c8161e73c9b34112174",
+    "proof/geometric-realisation.md": "0a7f3b0753b6c901e160170b920700c0e0bd4ac7009fcc6684c3e0aa5b13bd1e",
+    "proof/geometric-retraction.md": "1979dc6b438941f3d18985b033bc54888a5c0df7676f6aab7fde694d5b7458f8",
+    "proof/graph-class-distance.md": "93d74fa7ac5a9236a23f3aac7ecaeb3f6f853ade64c16c42b52731a862ce1073",
+    "proof/graph-contractibility.md": "9fdfa2ce5abb69c90b89011294d023afdd33e5c3de4a66fa007d84d1d921ae59",
+    "proof/graph-geometric-retraction.md": "8c88304fcbab771d68a19476ec4db122550427de2522ca9888838c449c3f02f5",
+    "proof/graph-horizontal-filling.md": "7c733c5915a566ddc71f3cb22e992bfa8747d9845aa055b2ebf5089c0390307e",
+    "proof/graph-horizontal-phases.md": "f16641e478ef60b226b9e3269dc98f5f30ba4675a6c455007505088c06871b45",
+    "proof/graph-ordinary-annuli.md": "d8593c3a9d9b40c4f52dd8822a65e8ad0ba9abee482a0a848e6d4e14a02439e1",
+    "proof/graph-packet-comparison.md": "084cdf9024bce986d5bfdefccf5eac4f407d92eea52e87112155aaec9ed23fcb",
+    "proof/graph-potential-carrier.md": "831434acbe97daca8df82b311e47faf6641377870222b907e449120e1b1d98d2",
+    "proof/graph-relative-height-example.md": "956e6e4ddaa92f4605d0f72cc25f45bbfb48738aab360ceefb7a89a8ff959925",
+    "proof/graph-six-component-example.md": "30ff8582c52df3f3f887bcd6667a0cc2641bd5b7a8603f5607d86c9d11040a30",
+    "proof/graph-structure.md": "77706d5901f862cfa91b2a4d4c202808fa3f1818ba9aa1e0011c2c4113167567",
+    "proof/graph-theorems.md": "cb3036bbbe612a91a4e161e2abb0b11177c728a5410d78105df9c54c5661d1b1",
+    "proof/matching-carrier.md": "7261527f4b706b431f243ac7d378ee550b3f312b3cea4a10b0b5aaf0d2d225f9",
+    "proof/objects.md": "b4106c525cc9e331bba0c54175ef7c52034e6c176fb342fd13be26f8d406c2fb",
+    "proof/part10-2.md": "eecfcc9b06fc2668e6dd4cb169bd8bed47d8973c9e5dcddc3d9511a1562a2fe5",
+    "proof/part10-3.md": "52d065b7519bccb395925daa44bd2278f8cc7af2041d1f1543decbeeb03fc279",
+    "proof/part10.md": "0507df4983a7033996916462ad40579c8271c50cfec1e440459fb8c8309013bd",
+    "proof/part11-2.md": "7c03356545e1706e687da3cdc074f9c537ff0a1a23134a7478ab4df1080b240b",
+    "proof/part11.md": "0416f84c39574dcab1de206da247f8707631b7e2ee1e350b839633e86c36ace8",
+    "proof/part12-2.md": "4a98ce40f2117351577c62ea946713744565bb7e5da3e876fca424a2c90fb6ee",
+    "proof/part12-3.md": "cd0c9f9b6c30ba78aa32414940df75d69c3e5f36c9090e4688e3d0af4e6d5637",
+    "proof/part12.md": "916e62766cb8bf04558c3e18c1850896c10c352a8bd0604e78a5e2e780904833",
+    "proof/part13.md": "f68f6a32d0b8703dd2bb9eefdd19e1ad6e667faba4880392e5cf3362fd9c7e2c",
+    "proof/part6.md": "626ab3fe52839551c99b3363a4d2e6b19a025b2794fd6b92ddef386cd8af7fcb",
+    "proof/part7-2.md": "af3fef04cd059a55ba67a4f9ce60923fc5c2c022d4a32ced0e01ed8ab5fae709",
+    "proof/part7.md": "3dd99e169d923249774a6aaf39f976c40e403a9d10a319a9164d29a15253dfbd",
+    "proof/part8-2.md": "20f217afcfbe6e511f83a35a467d02537a916f422f8b0a2cf0aca1a4c6e66051",
+    "proof/part8-3.md": "a31b8861f793c4a3d8e7967014d95567197492eb241f6152d9f511726d030244",
+    "proof/part8.md": "1ed23c2fc12427ef318b0524d2e666f5a8950f84cafadcf9993b433a5b25dbf4",
+    "proof/part9-2.md": "1dbaadc99667f0b0f10c506662b25dba8607af31c0aa40667964db2829b3d871",
+    "proof/part9-3.md": "71b53b3908a0e5dd42f4ab7b0f380c0c76bf7b57740bd229f4c0af8537c7e843",
+    "proof/part9-4.md": "42af75aba7d2da0f17203a62ab27ce136dd852660c1547b43d40c0cf5907720c",
+    "proof/part9.md": "152ffd33c24736508b195f9dad75c08949084c320cd8031fc842fab033638df4",
+    "proof/scope.md": "304f2d3b57be34b59e9beb557b703364cd4cbb722795978132100002ca448545",
+    "proof/splice-contractibility.md": "9fdc99b57856776ef8d6dcbb229abe0bd43b331359266578c192443a9f5eda65",
+    "proof/splice-examples.md": "89a8fc992a256c6573ed851a5475e6d8597b63d0a7520a905f6397a4c9e8a2c9",
+    "proof/splice-geometric-examples.md": "2c0496b79d8430f3bda5d0a8b1f97609cf8973609eca9305d282c268fe2c874d",
+    "proof/splice-geometric-normalisation.md": "935cf7610c8cfa367ca2ac860f1af2f4498cc4aa1ecdf70c84ed0dbdf72d7634",
+    "proof/splice-geometric-retraction.md": "3058d4bca6d4407ad747e724e6884ee84d145330c639570244d1b16ead1792b5",
+    "proof/splice-global-distance.md": "3b676e58f9da395ea84d5c1d68872c8d403273a7b01f57827a4553524cb6e93e",
+    "proof/splice-horizontal-order.md": "54ffa43527e94637fb5dd05fc5d5f5a736b237405324b02c08358df8a320e08e",
+    "proof/splice-horizontal-pieces.md": "a11e1c7e58472d7894316e3f0ade381ddc2e0d253b30cca7a9525a854a219e31",
+    "proof/splice-local-distance.md": "343227547a8f4df4eb2700e15ba2d2825fd48310e8c465bb8f37a79cd9da55a2",
+    "proof/splice-matching-carrier.md": "f4bf8b982175661fe436982cbedc36cbad6355c5a27b59aa6e0b445f00ce0aa4",
+    "proof/splice-minimal-cuts.md": "0cca3cac0ece12f30dd23ec4d80e0b7071bc3662460f55f0ed6a5751329e59fc",
+    "proof/splice-objects.md": "900b85a9153170bdcf9f542bcd593f41ee6eaa93b3728011c974d23023a60b27",
+    "proof/splice-one-cone.md": "3e8ea7b5adc7358e99157d7ad880602a7b4afa0a0f647e7eb162ab4360b5bec2",
+    "proof/splice-planar-blocks.md": "8347597dadd44b1c4b649c3c40c681026eab41ed3e95165769a324ae86df034b",
+    "proof/splice-trace-criterion.md": "4d692bde785abce5bf4918ff6afe9527f0b262a2404657b9361bd8fc8359ff86",
+    "proof/splice-trace-rounding.md": "46b350c49511cc354c03189c8cbaa47ac8ebe3147c6cf958725fc872dcc74beb",
+    "proof/splice-vertices.md": "bd248cdc2103f48a5e69ff807b8980b57a09685246be3cb92e5c942732f1f5ec",
+    "proof/two-boundaries.md": "fc075657bdfeea444f3019378c8975f2687cb5d28d20be2e6eec354e927afd83",
+    "proof/vertex-bijection.md": "a9c2ed3586ffd6fad80f9e085fd7b72ea9443b08668e412c81afdeddad236388"
+  },
+  "scope": "two copies of the five-edge marked-root planar support; exact fractions",
+  "script_sha256": "1f51e1e8e10cee7d0b36a7d22079615e89f2d271d531d1336d35a3cd9be77e59",
+  "shortcut_counterexamples": {
+    "common_threshold_midpoint_output": {
+      "U": "1/2",
+      "V": "1/2"
+    },
+    "correct_global_distance": 2,
+    "independent_rounding_support_diameter": 2,
+    "local_max_shortcut": 1,
+    "wrong_independent_root_shifts": 1
+  },
+  "status": "all exact finite assertions passed",
+  "topological_coordinate_diagnostics": {
+    "actual_linking_row_sums": [
+      -1,
+      -1,
+      -1,
+      -1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "fibre_intersection": 2,
+    "fibre_section_matrix": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "meridian_longitude_matrix": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  }
+}
